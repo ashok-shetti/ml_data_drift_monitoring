@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn
+evidently==0.4.16
+joblib
+streamlit
